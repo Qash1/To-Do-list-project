@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    text-align: center;
+    color: #eee;
+    font-size: 12px;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+    color: #eee;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 24px;
+    color: #eee;
+    text-align: center;
+}
+
+.title {
+    color: #2d716f;
+    background-color: black;
+    text-align: center;
+    font-size: 28px;
+    font-family: 'Times New Roman', Times, serif;
+}

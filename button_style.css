@@ -1,0 +1,32 @@
+.addBtn {
+    background-color: rgb(0, 171, 0);
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    border-style: none;
+    padding: 8px 8px;
+}
+
+.clearBtn {
+    background-color: rgb(171, 0, 0);
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    border-style: none;
+    padding: 8px 8px;
+}
+
+.removeAll {
+    background-color: rgb(0, 97, 200);
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    border-style: none;
+    padding: 8px 8px;
+}
